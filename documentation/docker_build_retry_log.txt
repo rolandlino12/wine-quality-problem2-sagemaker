@@ -1,0 +1,106 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  7.168kB
+
+Step 1/10 : FROM python:3.13.18-slim
+3.13.18-slim: Pulling from library/python
+95e67d9a68c4: Pulling fs layer
+44740977dfa3: Pulling fs layer
+6412bac4b93d: Pulling fs layer
+4eff9693f143: Pulling fs layer
+4eff9693f143: Waiting
+6412bac4b93d: Verifying Checksum
+6412bac4b93d: Download complete
+44740977dfa3: Verifying Checksum
+44740977dfa3: Download complete
+4eff9693f143: Verifying Checksum
+4eff9693f143: Download complete
+95e67d9a68c4: Verifying Checksum
+95e67d9a68c4: Download complete
+95e67d9a68c4: Pull complete
+44740977dfa3: Pull complete
+6412bac4b93d: Pull complete
+4eff9693f143: Pull complete
+Digest: sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
+Status: Downloaded newer image for python:3.13.18-slim
+ ---> 1aa6f25f1b9e
+Step 2/10 : ENV PYTHONUNBUFFERED=1
+ ---> Running in 42a288a4cae0
+ ---> Removed intermediate container 42a288a4cae0
+ ---> a08c929734d3
+Step 3/10 : ENV PYTHONDONTWRITEBYTECODE=1
+ ---> Running in 85ad47632323
+ ---> Removed intermediate container 85ad47632323
+ ---> 779bc0388481
+Step 4/10 : WORKDIR /opt/program
+ ---> Running in 235d1095dcba
+ ---> Removed intermediate container 235d1095dcba
+ ---> e637ac32d5aa
+Step 5/10 : COPY requirements.txt .
+ ---> 0f7cb061d901
+Step 6/10 : RUN pip install --no-cache-dir -r requirements.txt
+ ---> Running in 52e6c7f4393a
+Collecting numpy==2.2.6 (from -r requirements.txt (line 2))
+  Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting pandas==2.3.3 (from -r requirements.txt (line 3))
+  Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Collecting scikit-learn==1.9.1 (from -r requirements.txt (line 4))
+  Downloading scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 3))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas==2.3.3->-r requirements.txt (line 3))
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.3.3->-r requirements.txt (line 3))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting scipy>=1.10.0 (from scikit-learn==1.9.1->-r requirements.txt (line 4))
+  Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting joblib>=1.4.0 (from scikit-learn==1.9.1->-r requirements.txt (line 4))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1->-r requirements.txt (line 4))
+  Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn==1.9.1->-r requirements.txt (line 4))
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn==1.9.1->-r requirements.txt (line 4))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 189.4 MB/s  0:00:00
+Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 11.2 MB/s  0:00:01
+Downloading scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.1/9.1 MB 171.0 MB/s  0:00:00
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 286.7 MB/s  0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: pytz, tzdata, threadpoolctl, numpy, narwhals, cloudpickle, scipy, python-dateutil, joblib, scikit-learn, pandas
+
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.31.0 numpy-2.2.6 pandas-2.3.3 python-dateutil-4.0.0 pytz-2026.6 scikit-learn-1.9.1 scipy-1.18.1 threadpoolctl-3.8.0 tzdata-2026.6
+[91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[0m ---> Removed intermediate container 52e6c7f4393a
+ ---> ce763d1c7937
+Step 7/10 : COPY train.py .
+ ---> 70c75cc44e1e
+Step 8/10 : RUN mkdir -p /opt/ml/model     /opt/ml/output/data     /opt/ml/input/data/training
+ ---> Running in fcee84ecbe69
+ ---> Removed intermediate container fcee84ecbe69
+ ---> 0c70a328af76
+Step 9/10 : ENTRYPOINT ["python", "/opt/program/train.py"]
+ ---> Running in 3562cb412cb4
+ ---> Removed intermediate container 3562cb412cb4
+ ---> 1fedb17e6bca
+Step 10/10 : LABEL com.amazon.studio.user.resources=true
+ ---> Running in e750b2cd4819
+ ---> Removed intermediate container e750b2cd4819
+ ---> 6b623d3f20ff
+Successfully built 6b623d3f20ff
+Successfully tagged wine-quality-training:latest

@@ -1,0 +1,27 @@
+Container-based Linear Regression training
+Scikit-learn version: 1.9.1
+NumPy version: 2.2.6
+Pandas version: 2.3.3
+Dataset shape: (1599, 12)
+Missing values: 0
+Duplicate rows: 240
+Training samples: 1279
+Testing samples: 320
+
+Part B - Model Evaluation
+---------------------------------------------
+Experiment: With Custom Container
+MAE: 0.5035304415524375
+MSE: 0.39002514396395416
+RMSE: 0.6245199307980124
+R2: 0.4031803412796231
+Training Time (seconds): 0.04002713399995628
+Training Samples: 1279
+Testing Samples: 320
+Sample Prediction: 5.048344947860421
+
+Model verification passed.
+
+Model and evaluation artifacts saved successfully.
+Container training completed successfully.
+

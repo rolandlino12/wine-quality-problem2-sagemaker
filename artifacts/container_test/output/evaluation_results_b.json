@@ -1,0 +1,11 @@
+{
+    "Experiment": "With Custom Container",
+    "MAE": 0.5035304415524375,
+    "MSE": 0.39002514396395416,
+    "RMSE": 0.6245199307980124,
+    "R2": 0.4031803412796231,
+    "Training Time (seconds)": 0.04002713399995628,
+    "Training Samples": 1279,
+    "Testing Samples": 320,
+    "Sample Prediction": 5.048344947860421
+}
